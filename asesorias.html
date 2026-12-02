@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asesorías | AGS Calisthenics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config={theme:{extend:{colors:{ags:{black:'#0B0B0D',dark:'#111111',white:'#FFFFFF',offwhite:'#F8F9FA',red:'#E11D2E',redHover:'#DC2626',darkRed:'#8B0000',deepRed:'#991B1B',grayDark:'#27272A',grayMid:'#6B7280',grayLight:'#E5E7EB'}},fontFamily:{display:['Oswald','sans-serif'],sans:['Inter','sans-serif']},boxShadow:{'red-glow':'0 10px 30px -5px rgba(225,29,46,.35)'}}}};
+  </script>
+  <style>
+    body{font-family:Inter,sans-serif;background:#0B0B0D;color:#fff;overflow-x:hidden}
+    h1,h2,h3,h4,.font-sport{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+    .hero-bg{background:radial-gradient(circle at 75% 25%,rgba(139,0,0,.45) 0%,rgba(11,11,13,.96) 55%,#0B0B0D 100%)}
+    .planner-input{width:100%;background:#0B0B0D;color:#fff;border:1px solid #3f3f46;border-radius:10px;padding:12px 13px;outline:none}
+    .planner-input:focus{border-color:#E11D2E;box-shadow:0 0 0 2px rgba(225,29,46,.15)}
+    .planner-input option{background:#111;color:#fff}
+    ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#0B0B0D}::-webkit-scrollbar-thumb{background:#27272A;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#E11D2E}
+  </style>
+</head>
+<body class="antialiased selection:bg-ags-red selection:text-white">
+<header class="fixed top-0 left-0 right-0 z-40 bg-ags-black/95 backdrop-blur-md border-b border-ags-grayDark">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html#inicio" class="flex items-center gap-3"><span class="font-sport text-2xl font-bold tracking-wider">AGS <span class="text-ags-red">CALISTHENICS</span></span></a>
+    <a href="index.html#servicios" class="text-sm font-bold uppercase tracking-wider text-gray-300 hover:text-ags-red transition-colors"><i class="fa-solid fa-arrow-left mr-2"></i>Volver a servicios</a>
+  </div></div>
+</header>
+
+<main class="pt-20">
+  <section class="hero-bg py-16 sm:py-24 border-b border-ags-grayDark">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <span class="inline-flex items-center gap-2 bg-ags-red/15 text-ags-red border border-ags-red/30 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-widest"><i class="fa-solid fa-user-check"></i> Asesoría personalizada AGS</span>
+      <h1 id="page-title" class="text-4xl sm:text-6xl font-bold mt-5 mb-4">Seguimiento de Plancha</h1>
+      <p id="page-description" class="max-w-3xl mx-auto text-gray-300 text-base sm:text-lg leading-relaxed"></p>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-20 bg-ags-black">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-8">
+      <div class="lg:col-span-3 space-y-7">
+        <div class="border-l-4 border-ags-red bg-ags-dark rounded-r-2xl p-6 sm:p-8">
+          <span class="text-ags-red text-xs font-bold uppercase tracking-widest">Tu progreso, supervisado</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-2 mb-5">¿Qué incluye el seguimiento?</h2>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm text-gray-200">
+            <div class="flex gap-3"><i class="fa-solid fa-calendar-week text-ags-red mt-1"></i><p><strong class="text-white">Estructura de entrenamiento semanal</strong><br>Planificada y ajustada según tu evolución.</p></div>
+            <div class="flex gap-3"><i class="fa-solid fa-video text-ags-red mt-1"></i><p><strong class="text-white">Feedback y revisiones diarias</strong><br>De tus vídeos y sesiones de entrenamiento.</p></div>
+            <div class="flex gap-3"><i class="fa-solid fa-clock text-ags-red mt-1"></i><p><strong class="text-white">Atención a mensajes 24 horas</strong><br>Para resolver preguntas y dudas técnicas.</p></div>
+            <div class="flex gap-3"><i class="fa-solid fa-film text-ags-red mt-1"></i><p><strong class="text-white">Vídeos de calidad</strong><br>Técnica de ejercicios, consejos y explicaciones del método.</p></div>
+            <div class="flex gap-3"><i class="fa-solid fa-phone-volume text-ags-red mt-1"></i><p><strong class="text-white">1 llamada semanal</strong><br>Para revisar sensaciones, objetivos y ajustes.</p></div>
+            <div class="flex gap-3"><i class="fa-solid fa-crown text-ags-red mt-1"></i><p><strong class="text-white">Acceso al grupo VIP</strong><br>Todos los alumnos comparten progresos y dudas.</p></div>
+          </div>
+        </div>
+        <div class="bg-ags-dark border border-ags-grayDark rounded-2xl p-6 sm:p-8">
+          <h2 class="text-2xl font-bold mb-3">Un plan adaptado a ti</h2>
+          <p id="service-extra" class="text-gray-300 leading-relaxed"></p>
+          <ul id="service-features" class="mt-5 space-y-2 text-sm text-gray-200"></ul>
+          <div class="mt-5 flex flex-wrap gap-3 text-xs font-bold uppercase tracking-wider">
+            <span class="bg-ags-grayDark rounded-lg px-3 py-2"><i class="fa-solid fa-user-check text-ags-red mr-2"></i>Seguimiento individual</span>
+            <span class="bg-ags-grayDark rounded-lg px-3 py-2"><i class="fa-solid fa-chart-line text-ags-red mr-2"></i>Progresión continua</span>
+            <span class="bg-ags-grayDark rounded-lg px-3 py-2"><i class="fa-solid fa-comments text-ags-red mr-2"></i>Soporte directo</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="lg:col-span-2">
+        <div class="bg-white text-ags-black rounded-2xl p-6 sm:p-8 shadow-2xl lg:sticky lg:top-28">
+          <span class="text-ags-red text-xs font-bold uppercase tracking-widest">Personaliza tu asesoría</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-2 mb-2">Elige tu plan</h2>
+          <p class="text-sm text-ags-grayMid mb-6">Selecciona la duración y la forma de pago que prefieras.</p>
+
+          <form id="plan-form" class="space-y-5">
+            <div id="duration-wrap">
+              <label for="duration" class="block text-xs font-bold uppercase tracking-wider mb-2">Duración del seguimiento</label>
+              <select id="duration" class="planner-input" required>
+                <option value="1">1 mes · 40 €</option>
+                <option value="3">3 meses · 100 €</option>
+                <option value="6">6 meses · 200 €</option>
+              </select>
+            </div>
+            <div id="payment-wrap">
+              <label for="payment" class="block text-xs font-bold uppercase tracking-wider mb-2">Forma de pago</label>
+              <select id="payment" class="planner-input" required>
+                <option value="unico">Pago completo</option>
+                <option value="plazos">Pago en 3 plazos</option>
+              </select>
+              <p id="payment-note" class="text-xs text-ags-grayMid mt-2"></p>
+            </div>
+            <div class="bg-ags-offwhite rounded-xl p-4 border border-ags-grayLight">
+              <div class="flex justify-between items-center text-sm"><span class="text-ags-grayMid">Servicio</span><strong id="summary-service">Plancha</strong></div>
+              <div class="flex justify-between items-center text-sm mt-2"><span class="text-ags-grayMid">Duración</span><strong id="summary-duration">1 mes</strong></div>
+              <div class="border-t border-ags-grayLight my-3"></div>
+              <div class="flex justify-between items-center"><span class="font-bold">Total</span><strong id="summary-price" class="font-sport text-3xl text-ags-red">40 €</strong></div>
+              <p id="summary-installments" class="text-xs text-ags-grayMid mt-2"></p>
+              <p id="bonus" class="hidden text-xs font-bold text-green-700 mt-2"><i class="fa-solid fa-gift mr-1"></i>¡Incluye un mes de entrenamiento gratis!</p>
+            </div>
+            <button type="submit" class="w-full bg-ags-red hover:bg-ags-darkRed text-white rounded-xl py-4 font-sport tracking-wider text-lg transition-colors shadow-red-glow"><i class="fa-solid fa-cart-plus mr-2"></i> AÑADIR AL PLAN</button>
+            <p class="text-[11px] text-ags-grayMid text-center">Se añadirá al resumen de tu plan. Desde allí podrás enviar por WhatsApp todos los servicios seleccionados.</p>
+          </form>
+          <div id="basicos-contact" class="hidden"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="border-t border-ags-grayDark py-8 text-center text-xs text-gray-500"><span class="font-sport text-white">AGS <span class="text-ags-red">CALISTHENICS</span></span><p class="mt-2">© 2026 AGS Calisthenics · Alejandro García Simón</p></footer>
+
+<script>
+const catalog={
+  plancha:{title:'Seguimiento de Plancha',description:'Seguimiento individualizado mensual con revisión diaria de vídeos, llamada semanal y soporte 24h enfocado en Plancha.',extra:'Seguimiento individualizado mensual con revisión diaria de vídeos, llamada semanal y soporte 24h enfocado en Plancha.',features:['Estructura semanal + Grupo VIP','Feedback y revisiones diarias','1 llamada semanal + Dudas 24h'],prices:{1:40,3:100,6:200},installments:{6:[75,75,50]}},
+  front:{title:'Seguimiento de Front Lever',description:'Acompañamiento mensual completo para desbloquear y perfeccionar tu Front Lever con corrección técnica diaria.',extra:'Acompañamiento mensual completo para desbloquear y perfeccionar tu Front Lever con corrección técnica diaria.',features:['Estructura semanal + Grupo VIP','Feedback y revisiones diarias','1 llamada semanal + Dudas 24h'],prices:{1:40,3:100,6:200},installments:{6:[75,75,50]}},
+  elite:{title:'Seguimiento Élite',description:'El programa de alto rendimiento más completo: seguimiento individualizado con todos los objetivos que elijas (estáticos, básicos o los que necesites) y supervisión directa.',extra:'El programa de alto rendimiento más completo: seguimiento individualizado con todos los objetivos que elijas (estáticos, básicos o los que necesites) y supervisión directa.',features:['Todos tus objetivos en un solo plan','Revisiones diarias + Llamada semanal','Grupo VIP + Vídeos técnicos'],prices:{1:70,3:200,6:360},installments:{6:[120,120,120]}},
+  basicos:{title:'Seguimiento Básicos / Fullbody',description:'Entrenamiento supervisado para mejorar tus marcas en dominadas, fondos, muscle-ups y otros ejercicios básicos, trabajando la técnica, la fuerza y el acondicionamiento físico general.',extra:'Estructura semanal personalizada, revisiones y feedback de tus entrenamientos, llamada semanal, acceso al grupo VIP y soporte durante el proceso.',features:['Planificación adaptada a tu nivel y objetivos','Mejora de fuerza, técnica y control corporal','Feedback y revisiones de tus entrenamientos','1 llamada semanal + soporte para resolver dudas','Acceso al grupo VIP'],prices:{1:30,3:80,6:150},installments:{6:[50,50,50]}}
+};
+const params=new URLSearchParams(location.search);
+const key=params.get('servicio')||'plancha';
+const service=catalog[key]||catalog.plancha;
+document.getElementById('page-title').textContent=service.title;
+document.getElementById('page-description').textContent=service.description;
+document.getElementById('service-extra').textContent=service.extra;
+document.getElementById('service-features').innerHTML=(service.features||[]).map(f=>`<li class=\"flex items-start gap-2\"><i class=\"fa-solid fa-check text-ags-red mt-1\"></i><span>${f}</span></li>`).join('');
+document.getElementById('summary-service').textContent=service.title.replace('Seguimiento de ','');
+const duration=document.getElementById('duration');
+const payment=document.getElementById('payment');
+const form=document.getElementById('plan-form');
+
+// Construye las opciones con los precios del servicio seleccionado.
+duration.innerHTML=Object.entries(service.prices).map(([months,price])=>{
+  const label=`${months} ${months==='1'?'mes':'meses'}`;
+  return `<option value="${months}">${label} · ${price} €</option>`;
+}).join('');
+
+function updateSummary(){
+  const months=Number(duration.value);
+  const price=service.prices[months];
+  const parts=service.installments[months];
+  const label=`${months} ${months===1?'mes':'meses'}`;
+  const canSplit=Array.isArray(parts);
+  [...payment.options].forEach(option=>{
+    if(option.value==='plazos') option.disabled=!canSplit;
+  });
+  if(!canSplit) payment.value='unico';
+  document.getElementById('summary-duration').textContent=label;
+  document.getElementById('summary-price').textContent=`${price} €`;
+  document.getElementById('payment-note').textContent=canSplit
+    ? `Puedes pagar ${price} € de una vez o en 3 pagos de ${parts.join(' € + ')} €.`
+    : 'Para esta duración, el pago se realiza completo.';
+  document.getElementById('summary-installments').textContent=
+    payment.value==='plazos'&&canSplit ? `3 pagos: ${parts.join(' € + ')} €` : '';
+  document.getElementById('bonus').classList.toggle('hidden',months!==6);
+}
+
+duration.addEventListener('change',updateSummary);
+payment.addEventListener('change',updateSummary);
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const months=Number(duration.value);
+  const price=service.prices[months];
+  const parts=service.installments[months];
+  const label=`${months} ${months===1?'mes':'meses'}`;
+  const paymentText=payment.value==='plazos'&&parts
+    ? `3 pagos de ${parts.join(' € + ')} €`
+    : `Pago completo de ${price} €`;
+  const bonusText=months===6?' · Incluye un mes gratis':'';
+  const title=`${service.title} · ${label} · ${paymentText}${bonusText}`;
+  const item={id:`asesoria-${key}-${months}-${payment.value}`,title,price,period:paymentText,quantity:1};
+  try {
+    const saved=JSON.parse(localStorage.getItem('agsCart')||'[]');
+    const same=saved.findIndex(x=>x.id===item.id);
+    if(same>=0) saved[same]=item; else saved.push(item);
+    localStorage.setItem('agsCart',JSON.stringify(saved));
+  } catch(error) {
+    alert('No se pudo guardar el servicio en tu plan. Comprueba que el navegador permite el almacenamiento local.');
+    return;
+  }
+  const returnPath=(()=>{
+    try { const ref=new URL(document.referrer); return ref.origin===location.origin ? ref.pathname : 'index.html'; }
+    catch(_) { return 'index.html'; }
+  })();
+  window.location.href=`${returnPath}?openCart=1#servicios`;
+});
+updateSummary();
+</script>
+</body>
+</html>
